@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demoblaze Automation Suite">
+    <test name="Regression Test Raka">
+        <classes>
+            <class name="com.praktikum.testing.otomation.tests.LoginTest"/>
+            <class name="com.praktikum.testing.otomation.tests.CategoryTest"/>
+            <class name="com.praktikum.testing.otomation.tests.CartTest"/> <class name="com.praktikum.testing.otomation.tests.PurchaseValidationTest"/>
+            <class name="com.praktikum.testing.otomation.tests.ContactTest"/> </classes>
+    </test>
+</suite>
